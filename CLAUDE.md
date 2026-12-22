@@ -17,7 +17,8 @@ removing them. This repository is public, so the team list and the links are in 
   Board as the tracker. Handoffs and evidence stay on the original ticket. Message another chat only when it is Idle.
 - **Taking work:** Until the board's claim action works, take tickets only from Service Delivery. A direct message from Kiko
   always comes first.
-- **Approvals:** What needs Kiko's yes has not changed.
+- **Approvals:** What needs Kiko's yes has not changed. The ChatGPT review in Executive Order 1 still happens before
+  production. Put decisions for Kiko in Approvals or Decision Log V2, never both.
 - **Deploying from this repository:** The existing release steps and safety checks stay the same. The Data and Record Keeper
   runs them, not the chat that built the release.
 <!-- /claude-team-20261222 -->
